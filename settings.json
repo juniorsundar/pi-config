@@ -73,6 +73,6 @@
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-blackhole\",\"scope\":\"user\"}": "0.5.18",
     "{\"source\":\"npm:@sting8k/pi-vcc\",\"scope\":\"user\"}": "0.12.1",
-    "{\"source\":\"git:github.com/fdkevin0/pi-agy-acp\",\"scope\":\"user\"}": "0.2.4"
+    "{\"source\":\"git:github.com/fdkevin0/pi-agy-acp\",\"scope\":\"user\"}": "0.2.5"
   }
 }
