@@ -30,10 +30,10 @@
     "omniroute/cc/claude-haiku-5-5",
     "ds4/qwen3.8-flash-next",
     "ds4/qwen3.8-flash-next-chat",
-    "antigravity-acp/gemini-4-neon",
-    "antigravity-acp/gemini-4-argon",
-    "antigravity-acp/gemini-4-carbon",
-    "antigravity-acp/gemini-4-hydrogen"
+    "antigravity/gemini-4-neon",
+    "antigravity/gemini-4-argon",
+    "antigravity/gemini-4-carbon",
+    "antigravity/gemini-4-hydrogen"
   ],
   "hideThinkingBlock": true,
   "images": {
@@ -48,7 +48,7 @@
     "git:github.com/juniorsundar/my-pi-mono",
     "git:github.com/juniorsundar/writing-skills",
     "git:github.com/juniorsundar/engineering-skills",
-    "git:github.com/fdkevin0/pi-agy-acp"
+    "npm:pi-antigravity-bridge"
   ],
   "shellCommandPrefix": "export DIRENV_LOG_FORMAT=''; if command -v direnv >/dev/null 2>&1; then eval \"$(direnv export bash 2>/dev/null)\"; fi",
   "deepresearch": {
@@ -74,6 +74,7 @@
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-blackhole\",\"scope\":\"user\"}": "0.5.18",
     "{\"source\":\"npm:@sting8k/pi-vcc\",\"scope\":\"user\"}": "0.12.1",
-    "{\"source\":\"git:github.com/fdkevin0/pi-agy-acp\",\"scope\":\"user\"}": "0.2.5"
+    "{\"source\":\"git:github.com/fdkevin0/pi-agy-acp\",\"scope\":\"user\"}": "0.2.5",
+    "{\"source\":\"npm:pi-antigravity-bridge\",\"scope\":\"user\"}": "0.1.20"
   }
 }

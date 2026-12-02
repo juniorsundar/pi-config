@@ -1,0 +1,7 @@
+{
+  "toolMode": "pi-tools",
+  "agyExecutionMode": "accept-edits",
+  "bridgePiMcp": true,
+  "bridgePiSkills": true,
+  "bridgePiAgentsMd": true
+}
