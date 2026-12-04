@@ -24,8 +24,10 @@
     "cpa/claude-opus-5-5",
     "cpa/claude-sonnet-5-5",
     "cpa/claude-haiku-5-5",
-    "ds4/qwen3.8-flash-next",
-    "ds4/qwen3.8-flash-next-chat",
+    "qwen4/qwen4-35b-a3b-off",
+    "qwen4/qwen4-35b-a3b-low",
+    "qwen4/qwen4-35b-a3b-high",
+    "qwen4/qwen4-35b-a3b-xhigh",
     "antigravity/gemini-4-neon",
     "antigravity/gemini-4-carbon",
     "antigravity/gemini-4-hydrogen"
