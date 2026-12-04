@@ -12,7 +12,7 @@ prompt_mode: append
 skills: false
 extensions: false
 inheritExtensions: false
-extraArgs: -e ../extensions/omniroute-pi-provider/index.ts -e ../git/github.com/juniorsundar/my-pi-mono/extensions/fold/index.ts -e npm:pi-cliproxyapi-provider
+extraArgs: -e ../git/github.com/juniorsundar/my-pi-mono/extensions/fold/index.ts -e npm:pi-cliproxyapi-provider
 model: cpa/opencode-go/deepseek-v4.1-flash
 thinking: high
 name: worker

@@ -8,7 +8,7 @@ systemPromptMode: replace
 inheritProjectContext: false
 inheritSkills: false
 inheritExtensions: false
-extraArgs: -e ../extensions/omniroute-pi-provider/index.ts -e npm:pi-cliproxyapi-provider
+extraArgs: -e npm:pi-cliproxyapi-provider
 timeout: 300
 ---
 
