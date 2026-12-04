@@ -1,14 +1,14 @@
 ---
 name: r-verify
 description: Deep-research verifier — cross-references findings for consistency and factual accuracy
-model: opencode-go/muse-spark-1.3-contributor
+model: cpa/opencode-go/muse-spark-1.3-contributor
 tools: web_search, web_fetch, read, write
 thinking: low
 systemPromptMode: replace
 inheritProjectContext: false
 inheritSkills: false
 inheritExtensions: false
-extraArgs: -e ../extensions/omniroute-pi-provider/index.ts
+extraArgs: -e ../extensions/omniroute-pi-provider/index.ts -e npm:pi-cliproxyapi-provider
 timeout: 1200
 ---
 

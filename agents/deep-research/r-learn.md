@@ -1,14 +1,14 @@
 ---
 name: r-learn
 description: Deep-research learning specialist — fetches and extracts key information from URLs, producing structured findings with source citations
-model: opencode-go/muse-spark-1.3-contributor
+model: cpa/opencode-go/muse-spark-1.3-contributor
 tools: web_fetch, read, write
 thinking: low
 systemPromptMode: replace
 inheritProjectContext: false
 inheritSkills: false
 inheritExtensions: false
-extraArgs: -e ../git/github.com/juniorsundar/my-pi-mono/extensions/web-search/index.ts
+extraArgs: -e ../git/github.com/juniorsundar/my-pi-mono/extensions/web-search/index.ts -e npm:pi-cliproxyapi-provider
 timeout: 600
 ---
 

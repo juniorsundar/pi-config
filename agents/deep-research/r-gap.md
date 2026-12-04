@@ -1,14 +1,14 @@
 ---
 name: r-gap
 description: Deep-research gap analyst — reads the current state and identifies what's missing, conflicting, or insufficiently supported
-model: opencode-go/muse-spark-1.3-contributor
+model: cpa/opencode-go/muse-spark-1.3-contributor
 tools: read, write
 thinking: low
 systemPromptMode: replace
 inheritProjectContext: false
 inheritSkills: false
 inheritExtensions: false
-extraArgs: -e ../extensions/omniroute-pi-provider/index.ts
+extraArgs: -e ../extensions/omniroute-pi-provider/index.ts -e npm:pi-cliproxyapi-provider
 timeout: 300
 ---
 

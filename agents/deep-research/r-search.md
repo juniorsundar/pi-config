@@ -1,14 +1,14 @@
 ---
 name: r-search
 description: Deep-research search specialist — searches the web with multiple query angles and returns ranked results with relevance assessments
-model: opencode-go/muse-spark-1.3-contributor
+model: cpa/opencode-go/muse-spark-1.3-contributor
 tools: web_search
 thinking: low
 systemPromptMode: replace
 inheritProjectContext: false
 inheritSkills: false
 inheritExtensions: false
-extraArgs: -e ../git/github.com/juniorsundar/my-pi-mono/extensions/web-search/index.ts
+extraArgs: -e ../git/github.com/juniorsundar/my-pi-mono/extensions/web-search/index.ts -e npm:pi-cliproxyapi-provider
 timeout: 600
 ---
 
