@@ -28,6 +28,10 @@
     "qwen4/qwen4-35b-a3b-low",
     "qwen4/qwen4-35b-a3b-high",
     "qwen4/qwen4-35b-a3b-xhigh",
+    "qwen4/qwen4-35b-a3b-abliterated-off",
+    "qwen4/qwen4-35b-a3b-abliterated-low",
+    "qwen4/qwen4-35b-a3b-abliterated-high",
+    "qwen4/qwen4-35b-a3b-abliterated-xhigh",
     "antigravity/gemini-4-neon",
     "antigravity/gemini-4-carbon",
     "antigravity/gemini-4-hydrogen"

@@ -179,6 +179,105 @@
             "xhigh": "xhigh",
             "max": null
           }
+        },
+        {
+          "id": "qwen4-35b-a3b-abliterated-off",
+          "name": "Qwen4 35B-A3B abliterated (off)",
+          "reasoning": false,
+          "input": [
+            "text",
+            "image"
+          ],
+          "contextWindow": 1048576,
+          "maxTokens": 32768,
+          "samplingParams": {
+            "chat_template_kwargs": {
+              "enable_thinking": false,
+              "reasoning_effort": "off",
+              "preserve_thinking": true
+            }
+          }
+        },
+        {
+          "id": "qwen4-35b-a3b-abliterated-low",
+          "name": "Qwen4 35B-A3B abliterated (low)",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "contextWindow": 1048576,
+          "maxTokens": 32768,
+          "samplingParams": {
+            "chat_template_kwargs": {
+              "enable_thinking": true,
+              "reasoning_effort": "low",
+              "preserve_thinking": true
+            }
+          },
+          "thinkingLevelMap": {
+            "off": null,
+            "minimal": null,
+            "low": "low",
+            "medium": null,
+            "high": null,
+            "xhigh": null,
+            "max": null
+          }
+        },
+        {
+          "id": "qwen4-35b-a3b-abliterated-high",
+          "name": "Qwen4 35B-A3B abliterated (high)",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "contextWindow": 1048576,
+          "maxTokens": 32768,
+          "samplingParams": {
+            "chat_template_kwargs": {
+              "enable_thinking": true,
+              "reasoning_effort": "high",
+              "preserve_thinking": true
+            }
+          },
+          "thinkingLevelMap": {
+            "off": null,
+            "minimal": null,
+            "low": null,
+            "medium": null,
+            "high": "high",
+            "xhigh": null,
+            "max": null
+          }
+        },
+        {
+          "id": "qwen4-35b-a3b-abliterated-xhigh",
+          "name": "Qwen4 35B-A3B abliterated (xhigh)",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "contextWindow": 1048576,
+          "maxTokens": 32768,
+          "samplingParams": {
+            "chat_template_kwargs": {
+              "enable_thinking": true,
+              "reasoning_effort": "xhigh",
+              "preserve_thinking": true
+            }
+          },
+          "thinkingLevelMap": {
+            "off": null,
+            "minimal": null,
+            "low": null,
+            "medium": null,
+            "high": null,
+            "xhigh": "xhigh",
+            "max": null
+          }
         }
       ]
     }
