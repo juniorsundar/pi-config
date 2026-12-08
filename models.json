@@ -1,75 +1,9 @@
 {
   "providers": {
-    "llama.cpp": {
-      "modelOverrides": {
-        "qwen3.8-27b": {
-          "reasoning": true,
-          "contextWindow": 262144,
-          "maxTokens": 16384,
-          "input": [
-            "text",
-            "image"
-          ],
-          "thinkingLevelMap": {
-            "minimal": "low",
-            "low": "low",
-            "medium": "medium",
-            "high": "xhigh",
-            "xhigh": "xhigh",
-            "max": "xhigh"
-          },
-          "compat": {
-            "thinkingFormat": "chat-template",
-            "chatTemplateKwargs": {
-              "enable_thinking": {
-                "$var": "thinking.enabled"
-              },
-              "reasoning_effort": {
-                "$var": "thinking.effort",
-                "omitWhenOff": true
-              },
-              "preserve_thinking": true
-            },
-            "thinkingTokenBudgetField": "thinking_budget_tokens"
-          }
-        },
-        "qwen4-35b-a3b": {
-          "reasoning": true,
-          "contextWindow": 1048576,
-          "maxTokens": 32768,
-          "input": [
-            "text",
-            "image"
-          ],
-          "thinkingLevelMap": {
-            "minimal": null,
-            "low": "low",
-            "medium": null,
-            "high": "high",
-            "xhigh": "xhigh",
-            "max": null
-          },
-          "compat": {
-            "thinkingFormat": "chat-template",
-            "chatTemplateKwargs": {
-              "enable_thinking": {
-                "$var": "thinking.enabled"
-              },
-              "reasoning_effort": {
-                "$var": "thinking.effort",
-                "omitWhenOff": true
-              },
-              "preserve_thinking": true
-            },
-            "thinkingTokenBudgetField": "thinking_budget_tokens"
-          }
-        }
-      }
-    },
     "qwen4": {
       "baseUrl": "http://100.125.54.80:8080/v1",
       "api": "openai-completions",
-      "apiKey": "local",
+      "apiKey": "omlx-c96751550a88c0828b92b9580fb0ef92",
       "compat": {
         "supportsStore": false,
         "supportsDeveloperRole": false,
@@ -82,31 +16,8 @@
       },
       "models": [
         {
-          "id": "qwen4-35b-a3b-off",
-          "name": "Qwen4 35B-A3B (off)",
-          "reasoning": false,
-          "input": [
-            "text",
-            "image"
-          ],
-          "contextWindow": 524288,
-          "maxTokens": 32768,
-          "samplingParams": {
-            "chat_template_kwargs": {
-              "enable_thinking": false,
-              "reasoning_effort": "off",
-              "preserve_thinking": true
-            },
-            "temperature": 0.7,
-            "top_p": 0.8,
-            "top_k": 20,
-            "min_p": 0.0,
-            "presence_penalty": 1.5
-          }
-        },
-        {
-          "id": "qwen4-35b-a3b-low",
-          "name": "Qwen4 35B-A3B (low)",
+          "id": "qwen4-35b-a3b",
+          "name": "Qwen4 35B-A3B",
           "reasoning": true,
           "input": [
             "text",
@@ -114,118 +25,48 @@
           ],
           "contextWindow": 524288,
           "maxTokens": 32768,
-          "samplingParams": {
-            "chat_template_kwargs": {
-              "enable_thinking": true,
-              "reasoning_effort": "low",
-              "preserve_thinking": true
-            },
-            "temperature": 1.0,
-            "top_p": 0.95,
-            "top_k": 20,
-            "min_p": 0.0,
-            "presence_penalty": 0.0
-          },
           "thinkingLevelMap": {
-            "off": null,
+            "off": "off",
             "minimal": null,
             "low": "low",
             "medium": null,
-            "high": null,
-            "xhigh": null,
-            "max": null
-          }
-        },
-        {
-          "id": "qwen4-35b-a3b-high",
-          "name": "Qwen4 35B-A3B (high)",
-          "reasoning": true,
-          "input": [
-            "text",
-            "image"
-          ],
-          "contextWindow": 524288,
-          "maxTokens": 32768,
-          "samplingParams": {
-            "chat_template_kwargs": {
-              "enable_thinking": true,
-              "reasoning_effort": "high",
-              "preserve_thinking": true
-            },
-            "temperature": 1.0,
-            "top_p": 0.95,
-            "top_k": 20,
-            "min_p": 0.0,
-            "presence_penalty": 0.0
-          },
-          "thinkingLevelMap": {
-            "off": null,
-            "minimal": null,
-            "low": null,
-            "medium": null,
             "high": "high",
-            "xhigh": null,
-            "max": null
-          }
-        },
-        {
-          "id": "qwen4-35b-a3b-xhigh",
-          "name": "Qwen4 35B-A3B (xhigh)",
-          "reasoning": true,
-          "input": [
-            "text",
-            "image"
-          ],
-          "contextWindow": 524288,
-          "maxTokens": 32768,
-          "samplingParams": {
-            "chat_template_kwargs": {
-              "enable_thinking": true,
-              "reasoning_effort": "xhigh",
-              "preserve_thinking": true
-            },
-            "temperature": 1.0,
-            "top_p": 0.95,
-            "top_k": 20,
-            "min_p": 0.0,
-            "presence_penalty": 0.0
-          },
-          "thinkingLevelMap": {
-            "off": null,
-            "minimal": null,
-            "low": null,
-            "medium": null,
-            "high": null,
             "xhigh": "xhigh",
             "max": null
-          }
-        },
-        {
-          "id": "qwen4-35b-a3b-abliterated-off",
-          "name": "Qwen4 35B-A3B abliterated (off)",
-          "reasoning": false,
-          "input": [
-            "text",
-            "image"
-          ],
-          "contextWindow": 524288,
-          "maxTokens": 32768,
-          "samplingParams": {
-            "chat_template_kwargs": {
-              "enable_thinking": false,
-              "reasoning_effort": "off",
+          },
+          "compat": {
+            "thinkingFormat": "chat-template",
+            "chatTemplateKwargs": {
+              "enable_thinking": {
+                "$var": "thinking.enabled"
+              },
+              "reasoning_effort": {
+                "$var": "thinking.effort",
+                "omitWhenOff": true
+              },
               "preserve_thinking": true
-            },
-            "temperature": 0.7,
-            "top_p": 0.8,
+            }
+          },
+          "samplingParams": {
+            "temperature": 1.0,
+            "top_p": 0.95,
             "top_k": 20,
             "min_p": 0.0,
-            "presence_penalty": 1.5
+            "presence_penalty": 0.0
+          },
+          "samplingParamsByThinkingLevel": {
+            "off": {
+              "temperature": 0.7,
+              "top_p": 0.8,
+              "top_k": 20,
+              "min_p": 0.0,
+              "presence_penalty": 1.5
+            }
           }
         },
         {
-          "id": "qwen4-35b-a3b-abliterated-low",
-          "name": "Qwen4 35B-A3B abliterated (low)",
+          "id": "qwen4-35b-a3b-abliterated",
+          "name": "Qwen4 35B-A3B abliterated",
           "reasoning": true,
           "input": [
             "text",
@@ -233,90 +74,43 @@
           ],
           "contextWindow": 524288,
           "maxTokens": 32768,
-          "samplingParams": {
-            "chat_template_kwargs": {
-              "enable_thinking": true,
-              "reasoning_effort": "low",
-              "preserve_thinking": true
-            },
-            "temperature": 1.0,
-            "top_p": 0.95,
-            "top_k": 20,
-            "min_p": 0.0,
-            "presence_penalty": 0.0
-          },
           "thinkingLevelMap": {
-            "off": null,
+            "off": "off",
             "minimal": null,
             "low": "low",
             "medium": null,
-            "high": null,
-            "xhigh": null,
-            "max": null
-          }
-        },
-        {
-          "id": "qwen4-35b-a3b-abliterated-high",
-          "name": "Qwen4 35B-A3B abliterated (high)",
-          "reasoning": true,
-          "input": [
-            "text",
-            "image"
-          ],
-          "contextWindow": 524288,
-          "maxTokens": 32768,
-          "samplingParams": {
-            "chat_template_kwargs": {
-              "enable_thinking": true,
-              "reasoning_effort": "high",
-              "preserve_thinking": true
-            },
-            "temperature": 1.0,
-            "top_p": 0.95,
-            "top_k": 20,
-            "min_p": 0.0,
-            "presence_penalty": 0.0
-          },
-          "thinkingLevelMap": {
-            "off": null,
-            "minimal": null,
-            "low": null,
-            "medium": null,
             "high": "high",
-            "xhigh": null,
-            "max": null
-          }
-        },
-        {
-          "id": "qwen4-35b-a3b-abliterated-xhigh",
-          "name": "Qwen4 35B-A3B abliterated (xhigh)",
-          "reasoning": true,
-          "input": [
-            "text",
-            "image"
-          ],
-          "contextWindow": 524288,
-          "maxTokens": 32768,
-          "samplingParams": {
-            "chat_template_kwargs": {
-              "enable_thinking": true,
-              "reasoning_effort": "xhigh",
-              "preserve_thinking": true
-            },
-            "temperature": 1.0,
-            "top_p": 0.95,
-            "top_k": 20,
-            "min_p": 0.0,
-            "presence_penalty": 0.0
-          },
-          "thinkingLevelMap": {
-            "off": null,
-            "minimal": null,
-            "low": null,
-            "medium": null,
-            "high": null,
             "xhigh": "xhigh",
             "max": null
+          },
+          "compat": {
+            "thinkingFormat": "chat-template",
+            "chatTemplateKwargs": {
+              "enable_thinking": {
+                "$var": "thinking.enabled"
+              },
+              "reasoning_effort": {
+                "$var": "thinking.effort",
+                "omitWhenOff": true
+              },
+              "preserve_thinking": true
+            }
+          },
+          "samplingParams": {
+            "temperature": 1.0,
+            "top_p": 0.95,
+            "top_k": 20,
+            "min_p": 0.0,
+            "presence_penalty": 0.0
+          },
+          "samplingParamsByThinkingLevel": {
+            "off": {
+              "temperature": 0.7,
+              "top_p": 0.8,
+              "top_k": 20,
+              "min_p": 0.0,
+              "presence_penalty": 1.5
+            }
           }
         }
       ]
