@@ -73,8 +73,8 @@
   "fullscreenExitOutput": "transcript",
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-blackhole\",\"scope\":\"user\"}": "0.5.18",
-    "{\"source\":\"npm:@sting8k/pi-vcc\",\"scope\":\"user\"}": "0.12.1",
+    "{\"source\":\"npm:@sting8k/pi-vcc\",\"scope\":\"user\"}": "0.13.0",
     "{\"source\":\"git:github.com/fdkevin0/pi-agy-acp\",\"scope\":\"user\"}": "0.2.5",
-    "{\"source\":\"npm:pi-antigravity-bridge\",\"scope\":\"user\"}": "0.1.20"
+    "{\"source\":\"npm:pi-antigravity-bridge\",\"scope\":\"user\"}": "0.1.23"
   }
 }

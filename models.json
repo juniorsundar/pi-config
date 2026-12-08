@@ -89,14 +89,19 @@
             "text",
             "image"
           ],
-          "contextWindow": 1048576,
+          "contextWindow": 524288,
           "maxTokens": 32768,
           "samplingParams": {
             "chat_template_kwargs": {
               "enable_thinking": false,
               "reasoning_effort": "off",
               "preserve_thinking": true
-            }
+            },
+            "temperature": 0.7,
+            "top_p": 0.8,
+            "top_k": 20,
+            "min_p": 0.0,
+            "presence_penalty": 1.5
           }
         },
         {
@@ -107,14 +112,19 @@
             "text",
             "image"
           ],
-          "contextWindow": 1048576,
+          "contextWindow": 524288,
           "maxTokens": 32768,
           "samplingParams": {
             "chat_template_kwargs": {
               "enable_thinking": true,
               "reasoning_effort": "low",
               "preserve_thinking": true
-            }
+            },
+            "temperature": 1.0,
+            "top_p": 0.95,
+            "top_k": 20,
+            "min_p": 0.0,
+            "presence_penalty": 0.0
           },
           "thinkingLevelMap": {
             "off": null,
@@ -134,14 +144,19 @@
             "text",
             "image"
           ],
-          "contextWindow": 1048576,
+          "contextWindow": 524288,
           "maxTokens": 32768,
           "samplingParams": {
             "chat_template_kwargs": {
               "enable_thinking": true,
               "reasoning_effort": "high",
               "preserve_thinking": true
-            }
+            },
+            "temperature": 1.0,
+            "top_p": 0.95,
+            "top_k": 20,
+            "min_p": 0.0,
+            "presence_penalty": 0.0
           },
           "thinkingLevelMap": {
             "off": null,
@@ -161,14 +176,19 @@
             "text",
             "image"
           ],
-          "contextWindow": 1048576,
+          "contextWindow": 524288,
           "maxTokens": 32768,
           "samplingParams": {
             "chat_template_kwargs": {
               "enable_thinking": true,
               "reasoning_effort": "xhigh",
               "preserve_thinking": true
-            }
+            },
+            "temperature": 1.0,
+            "top_p": 0.95,
+            "top_k": 20,
+            "min_p": 0.0,
+            "presence_penalty": 0.0
           },
           "thinkingLevelMap": {
             "off": null,
@@ -188,14 +208,19 @@
             "text",
             "image"
           ],
-          "contextWindow": 1048576,
+          "contextWindow": 524288,
           "maxTokens": 32768,
           "samplingParams": {
             "chat_template_kwargs": {
               "enable_thinking": false,
               "reasoning_effort": "off",
               "preserve_thinking": true
-            }
+            },
+            "temperature": 0.7,
+            "top_p": 0.8,
+            "top_k": 20,
+            "min_p": 0.0,
+            "presence_penalty": 1.5
           }
         },
         {
@@ -206,14 +231,19 @@
             "text",
             "image"
           ],
-          "contextWindow": 1048576,
+          "contextWindow": 524288,
           "maxTokens": 32768,
           "samplingParams": {
             "chat_template_kwargs": {
               "enable_thinking": true,
               "reasoning_effort": "low",
               "preserve_thinking": true
-            }
+            },
+            "temperature": 1.0,
+            "top_p": 0.95,
+            "top_k": 20,
+            "min_p": 0.0,
+            "presence_penalty": 0.0
           },
           "thinkingLevelMap": {
             "off": null,
@@ -233,14 +263,19 @@
             "text",
             "image"
           ],
-          "contextWindow": 1048576,
+          "contextWindow": 524288,
           "maxTokens": 32768,
           "samplingParams": {
             "chat_template_kwargs": {
               "enable_thinking": true,
               "reasoning_effort": "high",
               "preserve_thinking": true
-            }
+            },
+            "temperature": 1.0,
+            "top_p": 0.95,
+            "top_k": 20,
+            "min_p": 0.0,
+            "presence_penalty": 0.0
           },
           "thinkingLevelMap": {
             "off": null,
@@ -260,14 +295,19 @@
             "text",
             "image"
           ],
-          "contextWindow": 1048576,
+          "contextWindow": 524288,
           "maxTokens": 32768,
           "samplingParams": {
             "chat_template_kwargs": {
               "enable_thinking": true,
               "reasoning_effort": "xhigh",
               "preserve_thinking": true
-            }
+            },
+            "temperature": 1.0,
+            "top_p": 0.95,
+            "top_k": 20,
+            "min_p": 0.0,
+            "presence_penalty": 0.0
           },
           "thinkingLevelMap": {
             "off": null,
