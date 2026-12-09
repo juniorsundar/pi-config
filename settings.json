@@ -9,11 +9,6 @@
   "enableInstallTelemetry": false,
   "enableSkillCommands": true,
   "enabledModels": [
-    "cpa/gpt-6.2-astra",
-    "cpa/gpt-6.2-sol",
-    "cpa/gpt-6.1-sol",
-    "cpa/gpt-6.1-terra",
-    "cpa/gpt-6-luna",
     "cpa/opencode-go/deepseek-v4-pro",
     "cpa/opencode-go/deepseek-v4.1-flash",
     "cpa/opencode-go/mimo-v2.6-pro",
@@ -67,7 +62,7 @@
   "fullscreenExitOutput": "transcript",
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-blackhole\",\"scope\":\"user\"}": "0.5.18",
-    "{\"source\":\"npm:@sting8k/pi-vcc\",\"scope\":\"user\"}": "0.13.0",
+    "{\"source\":\"npm:@sting8k/pi-vcc\",\"scope\":\"user\"}": "0.13.1",
     "{\"source\":\"git:github.com/fdkevin0/pi-agy-acp\",\"scope\":\"user\"}": "0.2.5",
     "{\"source\":\"npm:pi-antigravity-bridge\",\"scope\":\"user\"}": "0.1.23"
   }
