@@ -25,7 +25,7 @@
     "cpa/claude-sonnet-5-5",
     "cpa/claude-haiku-5-5",
     "qwen4/qwen4-35b-a3b",
-    "qwen4/qwen4-35b-a3b-abliterated",
+    "qwen4/qwen4-35b-a3b-uncensored",
     "antigravity/gemini-4-neon",
     "antigravity/gemini-4-carbon",
     "antigravity/gemini-4-hydrogen"
