@@ -23,7 +23,7 @@
             "text",
             "image"
           ],
-          "contextWindow": 524288,
+          "contextWindow": 262144,
           "maxTokens": 32768,
           "thinkingLevelMap": {
             "off": "off",
@@ -72,7 +72,7 @@
             "text",
             "image"
           ],
-          "contextWindow": 524288,
+          "contextWindow": 262144,
           "maxTokens": 32768,
           "thinkingLevelMap": {
             "off": "off",
