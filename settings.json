@@ -13,7 +13,6 @@
     "cpa/opencode-go/deepseek-v4.1-flash",
     "cpa/opencode-go/mimo-v2.6-pro",
     "cpa/opencode-go/mimo-v2.6-flash",
-    "cpa/opencode-go/muse-spark-1.3-contributor",
     "cpa/claude-fable-5-2",
     "cpa/claude-fable-5-1",
     "cpa/claude-opus-5-5",
@@ -22,6 +21,7 @@
     "qwen4/qwen4-35b-a3b",
     "qwen4/qwen4-35b-a3b-uncensored",
     "antigravity/gemini-4-neon",
+    "antigravity/gemini-helium",
     "antigravity/gemini-4-carbon",
     "antigravity/gemini-4-hydrogen"
   ],
@@ -29,10 +29,9 @@
   "images": {
     "blockImages": false
   },
-  "lastChangelogVersion": "1.8.0",
+  "lastChangelogVersion": "1.10.0",
   "packages": [
     "npm:@juicesharp/rpiv-todo",
-    "npm:@dietrichgebert/ponytail",
     "npm:@sting8k/pi-vcc",
     "git:github.com/juicesharp/rpiv-mono",
     "git:github.com/juniorsundar/my-pi-mono",
@@ -64,6 +63,6 @@
     "{\"source\":\"npm:pi-blackhole\",\"scope\":\"user\"}": "0.5.18",
     "{\"source\":\"npm:@sting8k/pi-vcc\",\"scope\":\"user\"}": "0.13.1",
     "{\"source\":\"git:github.com/fdkevin0/pi-agy-acp\",\"scope\":\"user\"}": "0.2.5",
-    "{\"source\":\"npm:pi-antigravity-bridge\",\"scope\":\"user\"}": "0.1.23"
+    "{\"source\":\"npm:pi-antigravity-bridge\",\"scope\":\"user\"}": "0.1.27"
   }
 }
