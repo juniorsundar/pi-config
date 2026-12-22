@@ -33,13 +33,10 @@
   },
   "lastChangelogVersion": "1.11.0",
   "packages": [
-    "npm:@juicesharp/rpiv-todo",
     "npm:@sting8k/pi-vcc",
-    "git:github.com/juicesharp/rpiv-mono",
     "git:github.com/juniorsundar/my-pi-mono",
     "npm:pi-antigravity-bridge",
-    "npm:pi-cliproxyapi-provider",
-    "npm:opensec-pi-fff"
+    "npm:pi-cliproxyapi-provider"
   ],
   "shellCommandPrefix": "export DIRENV_LOG_FORMAT=''; if command -v direnv >/dev/null 2>&1; then eval \"$(direnv export bash 2>/dev/null)\"; fi",
   "deepresearch": {
@@ -67,5 +64,12 @@
     "{\"source\":\"npm:@sting8k/pi-vcc\",\"scope\":\"user\"}": "0.13.1",
     "{\"source\":\"git:github.com/fdkevin0/pi-agy-acp\",\"scope\":\"user\"}": "0.2.5",
     "{\"source\":\"npm:pi-antigravity-bridge\",\"scope\":\"user\"}": "0.1.27"
+  },
+  "piBolt": {
+    "packages": [
+      "npm:opensec-pi-fff",
+      "npm:opensec-pi-todo"
+    ],
+    "packagesOverlay": true
   }
 }
