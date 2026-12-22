@@ -38,7 +38,8 @@
     "git:github.com/juicesharp/rpiv-mono",
     "git:github.com/juniorsundar/my-pi-mono",
     "npm:pi-antigravity-bridge",
-    "npm:pi-cliproxyapi-provider"
+    "npm:pi-cliproxyapi-provider",
+    "npm:opensec-pi-fff"
   ],
   "shellCommandPrefix": "export DIRENV_LOG_FORMAT=''; if command -v direnv >/dev/null 2>&1; then eval \"$(direnv export bash 2>/dev/null)\"; fi",
   "deepresearch": {
