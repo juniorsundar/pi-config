@@ -6,7 +6,7 @@ skills: false
 extensions: false
 inheritExtensions: false
 extraArgs: -e ../git/github.com/juniorsundar/my-pi-mono/extensions/web-search/index.ts -e ../git/github.com/juniorsundar/my-pi-mono/extensions/fold/index.ts -e npm:pi-cliproxyapi-provider
-model: ds4/qwen3.8-flash-next
+model: cpa/qwen/qwen4-35b-a3b
 thinking: low
 name: image-reader
 systemPromptMode: replace
