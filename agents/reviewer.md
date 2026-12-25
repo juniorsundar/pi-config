@@ -14,7 +14,7 @@ extensions: false
 inheritExtensions: false
 extraArgs: -e ../git/github.com/juniorsundar/my-pi-mono/extensions/fold/index.ts -e npm:pi-cliproxyapi-provider
 model: cpa/opencode-go/deepseek-v4.1-flash
-thinking: medium
+thinking: high
 name: reviewer
 systemPromptMode: replace
 inheritProjectContext: true
