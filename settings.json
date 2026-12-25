@@ -20,8 +20,9 @@
     "cpa/claude-opus-5-5",
     "cpa/claude-sonnet-5-5",
     "cpa/claude-haiku-5-5",
-    "qwen4/qwen4-35b-a3b",
-    "qwen4/qwen4-35b-a3b-uncensored",
+    "omlx/qwen4-35b-a3b",
+    "omlx/qwen4-35b-a3b-uncensored",
+    "omlx/mistral5-nano",
     "antigravity/gemini-4-neon",
     "antigravity/gemini-helium",
     "antigravity/gemini-4-carbon",
@@ -67,7 +68,7 @@
     "{\"source\":\"npm:@sting8k/pi-vcc\",\"scope\":\"user\"}": "0.13.2",
     "{\"source\":\"git:github.com/fdkevin0/pi-agy-acp\",\"scope\":\"user\"}": "0.2.5",
     "{\"source\":\"npm:pi-antigravity-bridge\",\"scope\":\"user\"}": "0.1.27",
-    "{\"source\":\"npm:opensec-pi-subagents\",\"scope\":\"user\"}": "0.24.1"
+    "{\"source\":\"npm:opensec-pi-subagents\",\"scope\":\"user\"}": "0.24.2"
   },
   "piBolt": {
     "packages": [

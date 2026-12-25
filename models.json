@@ -1,6 +1,6 @@
 {
   "providers": {
-    "qwen4": {
+    "omlx": {
       "baseUrl": "http://100.125.54.80:8080/v1",
       "api": "openai-completions",
       "apiKey": "omlx-c96751550a88c0828b92b9580fb0ef92",
@@ -111,6 +111,39 @@
               "min_p": 0.0,
               "presence_penalty": 1.5
             }
+          }
+        },
+        {
+          "id": "mistral5-nano",
+          "name": "Mistral 5 Nano (oQ2e)",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "contextWindow": 262144,
+          "maxTokens": 32768,
+          "thinkingLevelMap": {
+            "off": null,
+            "minimal": null,
+            "low": "low",
+            "medium": null,
+            "high": "high",
+            "xhigh": null,
+            "max": "max"
+          },
+          "compat": {
+            "thinkingFormat": "chat-template",
+            "chatTemplateKwargs": {
+              "reasoning_effort": {
+                "$var": "thinking.effort"
+              }
+            }
+          },
+          "samplingParams": {
+            "temperature": 1.0,
+            "top_p": 1.0,
+            "min_p": 0.005
           }
         }
       ]
